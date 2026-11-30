@@ -1,0 +1,19 @@
+{
+ "model": {
+  "base_yaml": "checkpoints/sam3d/ss_generator.yaml",
+  "backbone_node": "module.generator.backbone.reverse_fn.backbone",
+  "target": "anything4d.model.backbone_ss.VideoSparseStructureFlowTdfyWrapper",
+  "overrides": {
+   "n_alt": 12,
+   "cross_frame_attn_mode": {
+    "shape": "full",
+    "layout": "full"
+   },
+   "use_spatial_rope": false,
+   "use_temporal_rope": false,
+   "use_fp16": false,
+   "use_checkpoint": false
+  }
+ },
+ "warm_start_ckpt": "checkpoints/sam3d/ss_generator.ckpt"
+}

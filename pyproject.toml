@@ -1,0 +1,11 @@
+[project]
+name = "anything4d"
+version = "0.1.0"
+description = "4DAnything: feed-forward video-to-4D object reconstruction on SAM 3D Objects"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["anything4d*"]
+
+[tool.setuptools.package-data]
+anything4d = ["configs/*.json"]

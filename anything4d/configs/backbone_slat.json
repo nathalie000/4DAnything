@@ -1,0 +1,16 @@
+{
+ "model": {
+  "target": "anything4d.model.backbone_slat.VideoSLatFlowModelTdfyWrapper",
+  "base_yaml": "checkpoints/sam3d/slat_generator.yaml",
+  "backbone_node": "module.generator.backbone.reverse_fn.backbone",
+  "overrides": {
+   "n_alt": 12,
+   "use_fp16": false,
+   "start_rope": 12,
+   "use_checkpoint": false,
+   "use_spatial_rope": false,
+   "use_temporal_rope": false
+  }
+ },
+ "warm_start_ckpt": "checkpoints/sam3d/slat_generator.ckpt"
+}
