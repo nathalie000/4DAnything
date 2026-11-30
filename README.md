@@ -1,10 +1,43 @@
-<div align="center">
+<h1 align="center">4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild</h1>
 
-<h1>4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild</h1>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nathalie-chang-503a68271">Nathalie Claire Chang*</a>&emsp;
+  <a href="https://yehonathanlitman.github.io/">Yehonathan Litman*</a>&emsp;
+  <a href="https://shirleymaxx.github.io/">Xiaoxuan Ma</a>&emsp;
+  <a href="https://nicolasugrinovic.github.io/">Nicolás Ugrinovic</a>&emsp;
+  <a href="https://www.cs.cmu.edu/~ftorre/">Fernando De la Torre</a>&emsp;
+  <br>
+  <a href="https://kriskitani.github.io/">Kris Kitani</a>&emsp;
+  <a href="https://shubhtuls.github.io/">Shubham Tulsiani</a>
+</p>
 
-<a href="https://4danything.github.io/"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a> <a href="#"><img src="https://img.shields.io/badge/arXiv-TODO-b31b1b" alt="arXiv"></a> <a href="https://huggingface.co/ncc2/4DAnything"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-blue" alt="Weights"></a>
+<p align="center">
+  Carnegie Mellon University
+  <br>
+  <sub>*Equal Contribution</sub>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://arxiv.org/abs/TODO">
+    <img src="https://img.shields.io/badge/arXiv-4DAnything-d55c5c?logo=arxiv&style=flat" alt="arXiv">
+  </a>
+  &nbsp;
+  <a href="https://4danything.github.io">
+    <img src="https://img.shields.io/badge/Project-Page-6bbf59?logo=googlechrome&style=flat" alt="Project Page">
+  </a>
+  &nbsp;
+  <a href="https://4danything.github.io/#scene">
+    <img src="https://img.shields.io/badge/Interactive-4D-f2c14e?logo=unity&style=flat" alt="Interactive 4D">
+  </a>
+  &nbsp;
+  <a href="https://huggingface.co/ncc2/4DAnything">
+    <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-blue?style=flat" alt="Weights">
+  </a>
+</p>
+
+<h3 align="center">
+  ⚡️ TL;DR: Reconstruct complete 4D objects from casual monocular videos in a single forward pass.
+</h3>
 
 <div align="center">
 <img src="assets/docs/teaser.gif" alt="4DAnything teaser">
@@ -12,7 +45,7 @@
 
 ## 🆕 Updates
 
-- **TODO**: inference code and weights released.
+- **12/01/2026**: inference code and weights released.
 
 ## ⚙️ Installation
 
@@ -101,10 +134,14 @@ See [LICENSE](LICENSE). The SAM 3D Objects and VGGT-Omega weights are under thei
 
 ## 📚 Citation
 
+If you find this work useful, please cite:
 ```bibtex
-@article{4danything,
-  title  = {4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild},
-  author = {TODO},
-  year   = {2026}
+@article{chang20264danything,
+  author  = {Chang, Nathalie Claire and Litman, Yehonathan and Ma, Xiaoxuan and
+             Ugrinovic, Nicol{\'a}s and De la Torre, Fernando and Kitani, Kris and
+             Tulsiani, Shubham},
+  title   = {{4DAnything}: Generalizable Feed-Forward {4D} Reconstruction In-The-Wild},
+  journal = {arXiv preprint arXiv:TODO},
+  year    = {2026},
 }
 ```
