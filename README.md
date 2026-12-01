@@ -96,11 +96,10 @@ python inference/visualize.py --out outputs/kangaroo                   # rendere
 
 ## 🎨 Examples
 
-Outputs of the Quick Start commands: input video, the reconstruction rendered from the input camera, and two novel views.
+Outputs of the Quick Start commands. Top: input video, the reconstruction rendered from the input camera, and the reconstruction over the input. Bottom: an orbit around the reconstructed object in the scene.
 
-<p align="center"><img src="assets/docs/example_libby.gif" width="100%"></p>
-<p align="center"><img src="assets/docs/example_horse.gif" width="100%"></p>
 <p align="center"><img src="assets/docs/example_horse_scene.gif" width="100%"></p>
+<p align="center"><img src="assets/docs/example_kangaroo_scene.gif" width="100%"></p>
 
 ## 🎬 Input
 
