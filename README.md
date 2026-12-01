@@ -98,7 +98,9 @@ python inference/visualize.py --out outputs/kangaroo                   # rendere
 
 Outputs of the Quick Start commands: input video, the reconstruction rendered from the input camera, and two novel views.
 
-<p align="center"><img src="assets/docs/example_kangaroo.gif" width="100%"></p>
+<p align="center"><img src="assets/docs/example_libby.gif" width="100%"></p>
+<p align="center"><img src="assets/docs/example_horse.gif" width="100%"></p>
+<p align="center"><img src="assets/docs/example_horse_scene.gif" width="100%"></p>
 
 ## 🎬 Input
 
@@ -130,7 +132,7 @@ See [LICENSE](LICENSE). The SAM 3D Objects and VGGT-Omega weights are under thei
 | [gsplat](https://github.com/nerfstudio-project/gsplat) | rendering |
 | [SAM 2](https://github.com/facebookresearch/sam2) | video object masks |
 | [MoGe](https://github.com/microsoft/MoGe) | optional per-frame pointmaps |
-| PAD3R | node deformation and skinning |
+| [PAD3R](https://github.com/pad3r/pad3r-public) | node deformation and skinning |
 
 ## 📚 Citation
 
