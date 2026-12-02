@@ -40,7 +40,7 @@
 </h3>
 
 <div align="center">
-<img src="assets/docs/teaser.gif" alt="4DAnything teaser">
+  <img width="600" height="338" alt="teaser" src="https://github.com/user-attachments/assets/43917ef0-280b-43e0-b2f6-249fe1241084" />
 </div>
 
 ## 🆕 Updates
